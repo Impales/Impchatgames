@@ -1,0 +1,19 @@
+win-commands:
+  - "/claimadmin give %player% cavern"
+
+
+prefix: "&f[&a&lScuffle&5&lMC&f] &r"
+
+# Broadcast messages. Placeholders:
+#   typing:   %answer%
+#   scramble: %scrambled%
+#   math:     %problem%
+#   win:      %player%  %answer%  %time%
+#   timeout:  %answer%
+messages:
+  typing: "&aFirst to type &e%answer%&a wins a prize!"
+  scramble: "&aUnscramble &e%scrambled%"
+  math: "&aWhat is &e%problem%&a?"
+  win: "&e%player%&a answered &e%answer%&a in %time%s!"
+  timeout: "Time's up! The answer was &e%answer%&r."
+

@@ -1,0 +1,9 @@
+problems:
+  - problem: "2 + 2"
+    answer: "4"
+  - problem: "7 x 8"
+    answer: "56"
+  - problem: "100 - 37"
+    answer: "63"
+  - problem: "12 x 12"
+    answer: "144"

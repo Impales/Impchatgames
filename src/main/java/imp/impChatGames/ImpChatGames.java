@@ -1,6 +1,6 @@
 package imp.impChatGames;
 
-import imp.impChatGames.commands.StartGameCommand;
+import imp.impChatGames.commands.ChatGameCommand;
 import imp.impChatGames.config.Messages;
 import imp.impChatGames.data.GameData;
 import imp.impChatGames.game.GameManager;
@@ -25,9 +25,9 @@ public final class ImpChatGames extends JavaPlugin {
         manager = new GameManager(this, data, messages);
 
         getServer().getPluginManager().registerEvents(new ChatListener(manager), this);
-        StartGameCommand startGame = new StartGameCommand(manager, messages);
-        getCommand("startgame").setExecutor(startGame);
-        getCommand("startgame").setTabCompleter(startGame);
+        ChatGameCommand chatGame = new ChatGameCommand(manager, messages);
+        getCommand("chatgame").setExecutor(chatGame);
+        getCommand("chatgame").setTabCompleter(chatGame);
 
         manager.startAutoRounds();
     }

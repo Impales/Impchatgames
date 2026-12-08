@@ -5,8 +5,8 @@ main: imp.impChatGames.ImpChatGames
 api-version: '1.21.11'
 load: POSTWORLD
 commands:
-  startgame:
+  chatgame:
     description: Start a chat game round
-    usage: /chatgame [typing|scramble|math]
+    usage: /chatgame [typing|scramble|math] [word or expression]
     aliases: [cg]
     permission: imp.chatgames

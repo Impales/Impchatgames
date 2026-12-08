@@ -4,6 +4,11 @@ win-commands:
 
 prefix: "&f[&a&lScuffle&5&lMC&f] &r"
 
+# Inclusive integer limits for generated math operands. The answer may be outside these limits.
+math:
+  lower-bound: 1
+  upper-bound: 12
+
 # Broadcast messages. Placeholders:
 #   typing:   %answer%
 #   scramble: %scrambled%

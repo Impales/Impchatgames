@@ -2,9 +2,12 @@ imp\impChatGames\commands\StartGameCommand.class
 imp\impChatGames\config\Messages.class
 imp\impChatGames\game\GameManager$Round.class
 imp\impChatGames\ImpChatGames.class
-imp\impChatGames\game\GameManager$1.class
+imp\impChatGames\game\GameManager$MathBounds.class
+imp\impChatGames\game\MathExpression$Fraction.class
 imp\impChatGames\game\GameManager.class
 imp\impChatGames\data\GameData.class
 imp\impChatGames\game\GameType.class
-imp\impChatGames\data\GameData$MathProblem.class
+imp\impChatGames\commands\ChatGameCommand.class
+imp\impChatGames\game\MathProblem.class
 imp\impChatGames\listeners\ChatListener.class
+imp\impChatGames\game\MathExpression.class

@@ -2,6 +2,7 @@ package imp.impChatGames.game;
 
 import imp.impChatGames.config.Messages;
 import imp.impChatGames.data.GameData;
+import imp.impChatGames.listeners.created.WinChatGameEvent;
 import org.bukkit.Bukkit;
 import org.bukkit.entity.Player;
 import org.bukkit.plugin.java.JavaPlugin;
@@ -137,6 +138,9 @@ public class GameManager {
                     "%answer%", winningAnswer,
                     "%time%", String.format("%.2f", elapsed / 1000.0)));
             runWinCommands(player);
+
+            Bukkit.getPluginManager().callEvent(new WinChatGameEvent(player));
+
         });
     }
 

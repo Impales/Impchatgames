@@ -1,5 +1,6 @@
 imp\impChatGames\commands\StartGameCommand.class
 imp\impChatGames\config\Messages.class
+imp\impChatGames\listeners\created\WinChatGameEvent.class
 imp\impChatGames\game\GameManager$Round.class
 imp\impChatGames\ImpChatGames.class
 imp\impChatGames\game\GameManager$MathBounds.class
